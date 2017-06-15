@@ -1,1 +1,26 @@
-* Test plans
+= Actual status
+
+== End-to-end tests
+
+== Integration tests
+
+== Unit tests
+
+== Performance tests
+
+== Code quality tests
+
+= Test plans
+
+
+== End-to-end tests
+
+== Integration tests
+
+== Unit tests
+
+== Performance tests
+
+== Code quality tests
+
+= Action items
