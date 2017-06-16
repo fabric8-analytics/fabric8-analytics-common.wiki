@@ -1,43 +1,120 @@
 = Actual status
 
-== End-to-end tests
 
 == Integration tests
 
-Integration tests are part of the https://github.com/fabric8-analytics/fabric8-analytics-common repository
+Priority: *high*
+
+Integration tests are part of the https://github.com/fabric8-analytics/fabric8-analytics-common[fabric8-analytics-common] repository
+
+They are based on the http://pythonhosted.org/behave/[Behave] project
 
 === Documentation
 
-* https://github.com/fabric8-analytics/fabric8-analytics-common/blob/master/integration-tests/README.md
+* Documentation is part of the https://github.com/fabric8-analytics/fabric8-analytics-common[fabric8-analytics-common] repository, see
+ https://github.com/fabric8-analytics/fabric8-analytics-common/blob/master/integration-tests/README.md[README.md]
 * Contains outdated informations
 * Needs to be updated
 
 === Issues/TODO
 
-* https://github.com/fabric8-analytics/fabric8-analytics-common/issues/42
+* https://github.com/fabric8-analytics/fabric8-analytics-common/issues/42[Update information about Integration Tests for Bayesian Core API]
 
 === Blockers
 
-* https://github.com/fabric8-analytics/fabric8-analytics-common/issues/21
-* https://github.com/fabric8-analytics/fabric8-analytics-server/issues/20
-* https://github.com/fabric8-analytics/fabric8-analytics-server/issues/21
+* https://github.com/fabric8-analytics/fabric8-analytics-common/issues/21[The link to API examples does not work]
+* https://github.com/fabric8-analytics/fabric8-analytics-server/issues/20[README.md: Link to the RAML file is invalid]
+* https://github.com/fabric8-analytics/fabric8-analytics-server/issues/21[README.md: Link to the JSON schema is invalid]
+
+
+
+'''
+
+
+
+== End-to-end tests
+
+Priority: *high*
+
+=== Documentation
+
+=== Issues/TODO
+
+=== Blockers
+
+
+
+'''
+
+
 
 == Unit tests
+
+Priority: *normal*
 
 Unit tests are part of sources for all components
 
 === Documentation
 
-N/A
+N/A (see Issues below)
+
+=== Issues/TODO
+
+* https://github.com/fabric8-analytics/fabric8-analytics-server/issues/28[RFE: FAQ for unit test developers]
+* https://github.com/fabric8-analytics/fabric8-analytics-server/issues/29[RFE: figure out how to measure code coverage for unit test]
+
+=== Blockers
+
+
+
+'''
+
+
 
 == Performance tests
 
+Priority: *normal*
+
 N/A at this moment
+
+=== Documentation
+
+=== Issues/TODO
+
+=== Blockers
+
+
+
+'''
+
+
 
 == Code quality tests
 
+Priority: *low*
+
+N/A at this moment
+
+=== Documentation
+
+=== Issues/TODO
+
+* https://github.com/fabric8-analytics/fabric8-analytics-server/issues/30[RFE: implement some sort of code quality tests (lints)]
+
+=== Blockers
+
+
+
+'''
+
+
 
 = Test plans
+
+== Overall
+
+Move this document from wiki to the new repo? *fabric8-qa* or something like this?
+
 
 == End-to-end tests
 
@@ -52,6 +129,7 @@ N/A at this moment
 == Unit tests
 
 * https://github.com/fabric8-analytics/fabric8-analytics-server/issues/28
+* https://github.com/fabric8-analytics/fabric8-analytics-server/issues/29
 
 == Performance tests
 
@@ -60,3 +138,11 @@ N/A at this moment
 == Code quality tests
 
 * The process needs to be refined
+* https://github.com/fabric8-analytics/fabric8-analytics-server/issues/30
+
+= Useful links
+* http://pythontesting.net/start-here/[Introductions to Python Testing Frameworks]
+* http://pythonhosted.org/behave/[Behave framework]
+* https://docs.python.org/3.3/library/unittest.html#[unittest — Unit testing framework]
+* http://docs.python-requests.org/en/master/[Requests: HTTP for Humans]
+
