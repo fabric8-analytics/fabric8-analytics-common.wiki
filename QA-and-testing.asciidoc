@@ -62,6 +62,7 @@ N/A (see Issues below)
 
 * https://github.com/fabric8-analytics/fabric8-analytics-server/issues/28[RFE: FAQ for unit test developers]
 * https://github.com/fabric8-analytics/fabric8-analytics-server/issues/29[RFE: figure out how to measure code coverage for unit test]
+* code coverage on https://codecov.io/gh/fabric8-analytics/
 
 === Blockers
 
