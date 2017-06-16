@@ -7,6 +7,7 @@
 Integration tests are part of the https://github.com/fabric8-analytics/fabric8-analytics-common repository
 
 === Documentation
+
 * https://github.com/fabric8-analytics/fabric8-analytics-common/blob/master/integration-tests/README.md
 * Contains outdated informations
 * Needs to be updated
@@ -18,6 +19,8 @@ Integration tests are part of the https://github.com/fabric8-analytics/fabric8-a
 === Blockers
 
 * https://github.com/fabric8-analytics/fabric8-analytics-common/issues/21
+* https://github.com/fabric8-analytics/fabric8-analytics-server/issues/20
+* https://github.com/fabric8-analytics/fabric8-analytics-server/issues/21
 
 == Unit tests
 
@@ -25,12 +28,18 @@ Integration tests are part of the https://github.com/fabric8-analytics/fabric8-a
 
 == Code quality tests
 
-= Test plans
 
+= Test plans
 
 == End-to-end tests
 
 == Integration tests
+
+* Cooperate with devels to update API documentation
+* Update https://github.com/fabric8-analytics/fabric8-analytics-common/blob/master/integration-tests/README.md
+* Create smoketests
+* Create tests for all server API calls
+* Create tests for all jobs API calls
 
 == Unit tests
 
