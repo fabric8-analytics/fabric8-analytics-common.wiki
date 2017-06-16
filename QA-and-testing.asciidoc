@@ -24,7 +24,15 @@ Integration tests are part of the https://github.com/fabric8-analytics/fabric8-a
 
 == Unit tests
 
+Unit tests are part of sources for all components
+
+=== Documentation
+
+N/A
+
 == Performance tests
+
+N/A at this moment
 
 == Code quality tests
 
@@ -43,8 +51,12 @@ Integration tests are part of the https://github.com/fabric8-analytics/fabric8-a
 
 == Unit tests
 
+* https://github.com/fabric8-analytics/fabric8-analytics-server/issues/28
+
 == Performance tests
+
+* Cooperate with pmacik who is responsible for perftests for all components
 
 == Code quality tests
 
-= Action items
+* The process needs to be refined
