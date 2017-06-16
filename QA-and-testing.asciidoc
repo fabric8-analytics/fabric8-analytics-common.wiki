@@ -4,6 +4,21 @@
 
 == Integration tests
 
+Integration tests are part of the https://github.com/fabric8-analytics/fabric8-analytics-common repository
+
+=== Documentation
+* https://github.com/fabric8-analytics/fabric8-analytics-common/blob/master/integration-tests/README.md
+* Contains outdated informations
+* Needs to be updated
+
+=== Issues/TODO
+
+* https://github.com/fabric8-analytics/fabric8-analytics-common/issues/42
+
+=== Blockers
+
+* https://github.com/fabric8-analytics/fabric8-analytics-common/issues/21
+
 == Unit tests
 
 == Performance tests
