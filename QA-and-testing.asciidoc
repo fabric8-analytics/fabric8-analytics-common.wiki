@@ -37,11 +37,12 @@ They are based on the http://pythonhosted.org/behave/[Behave] project
 Priority: *high*
 
 === Documentation
+POC for EE tests : https://github.com/naina-verma/poc-tests-analytics/blob/master/README.md
 
 === Issues/TODO
 
 === Blockers
-
+Due to Build pipeline cannot proceed with automating UI stack reports.
 
 
 '''
