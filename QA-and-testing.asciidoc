@@ -15,10 +15,12 @@ They are based on the http://pythonhosted.org/behave/[Behave] project
  https://github.com/fabric8-analytics/fabric8-analytics-common/blob/master/integration-tests/README.md[README.md]
 * Contains outdated informations
 * Needs to be updated
+* Test steps description are now generated and presented on page https://fabric8-analytics.github.io/common.html[fabric8-analytics.github.io]
 
 === Issues/TODO
 
 * https://github.com/fabric8-analytics/fabric8-analytics-common/issues/42[Update information about Integration Tests for Bayesian Core API]
+* https://github.com/fabric8-analytics/fabric8-analytics-common/issues/64[Document all test steps implemented in the common.py module]
 
 === Blockers
 
@@ -38,6 +40,7 @@ Priority: *high*
 
 === Documentation
 POC for EE tests : https://github.com/naina-verma/poc-tests-analytics/blob/master/README.md
+All EE tests should go to: https://github.com/fabric8io/fabric8-test
 
 === Issues/TODO
 
@@ -63,7 +66,9 @@ N/A (see Issues below)
 
 * https://github.com/fabric8-analytics/fabric8-analytics-server/issues/28[RFE: FAQ for unit test developers]
 * https://github.com/fabric8-analytics/fabric8-analytics-server/issues/29[RFE: figure out how to measure code coverage for unit test]
-* code coverage on https://codecov.io/gh/fabric8-analytics/
+* run test coverage reports periodically
+* publish code coverage on https://codecov.io/gh/fabric8-analytics/
+* setup a git hook?
 
 === Blockers
 
@@ -77,7 +82,9 @@ N/A (see Issues below)
 
 Priority: *normal*
 
-N/A at this moment
+* Performance tests are run against Core server (almighty-core)
+* CRUD tests for workitems
+* Contact information: Pavel Macik
 
 === Documentation
 
@@ -102,6 +109,7 @@ N/A at this moment
 === Issues/TODO
 
 * https://github.com/fabric8-analytics/fabric8-analytics-server/issues/30[RFE: implement some sort of code quality tests (lints)]
+* setup a git hook?
 
 === Blockers
 
