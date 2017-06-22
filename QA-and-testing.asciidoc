@@ -119,6 +119,31 @@ N/A at this moment
 
 
 
+== Regression tests
+
+Priority: *low*
+
+N/A at this moment
+
+=== Documentation
+
+N/A
+
+=== Issues/TODO
+
+* TBD
+
+=== Blockers
+
+* TBD
+
+
+
+
+'''
+
+
+
 = Test plans
 
 == Overall
@@ -131,6 +156,7 @@ Move this document from wiki to the new repo? *fabric8-qa* or something like thi
 * [&times;] Make sure that all tests are on https://github.com/fabric8io/fabric8-test
 * [&times;] Dockerize the tests
 * [&times;] Further cooperate with Leonard Dimaggio on plans for EE tests
+* [&times;] Specify test scenarios
 
 == Integration tests
 
@@ -162,6 +188,13 @@ Move this document from wiki to the new repo? *fabric8-qa* or something like thi
 * [-] Cooperate with devels to integrate tests into MR workflow
 * [?] Possibly use GIT hooks for this task
 
+== Regression tests
+
+* [-] Define the process
+* [-] Cooperate with devels to follow the process
+* [-] Update/create Jenkins jobs to perform regression tests
+
+
 
 '''
 
@@ -171,5 +204,5 @@ Move this document from wiki to the new repo? *fabric8-qa* or something like thi
 * http://pythonhosted.org/behave/[Behave framework]
 * https://docs.python.org/3.3/library/unittest.html#[unittest — Unit testing framework]
 * http://docs.python-requests.org/en/master/[Requests: HTTP for Humans]
-
-
+* https://en.wikipedia.org/wiki/Regression_testing[Regression testing]
+* https://github.com/pmacik/ldimaggi-perfcake[Red Hat Developer Performance Tests]
