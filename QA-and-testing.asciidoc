@@ -165,8 +165,8 @@ Move this document from wiki to the new repo? *fabric8-qa* or something like thi
 * [-] Cooperate with devels to update API documentation
 * [&#x2713;] Update https://github.com/fabric8-analytics/fabric8-analytics-common/blob/master/integration-tests/README.md
 * [&#x2713;] Create smoketests
-* [-] Create tests for all server API calls
-* [-] Create tests for all jobs API calls
+* [-] Create tests for all https://raw.githubusercontent.com/fabric8-analytics/fabric8-analytics.github.io/master/server-api.txt[server API calls]
+* [-] Create tests for all https://raw.githubusercontent.com/fabric8-analytics/fabric8-analytics.github.io/master/jobs-api.txt[jobs API calls]
 * [&times;] Create API test coverage report
 
 == Unit tests
