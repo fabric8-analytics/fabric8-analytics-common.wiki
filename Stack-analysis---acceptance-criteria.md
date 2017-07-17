@@ -1,0 +1,1 @@
+# Acceptance criteria for the stack analysis v2
