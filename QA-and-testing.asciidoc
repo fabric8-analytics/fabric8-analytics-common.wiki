@@ -28,6 +28,9 @@ They are based on the http://pythonhosted.org/behave/[Behave] project
 * https://github.com/fabric8-analytics/fabric8-analytics-server/issues/20[README.md: Link to the RAML file is invalid]
 * https://github.com/fabric8-analytics/fabric8-analytics-server/issues/21[README.md: Link to the JSON schema is invalid]
 
+=== Done
+
+* https://github.com/fabric8-analytics/fabric8-analytics-common/issues/64[Document all test steps implemented in the common.py module]
 
 
 '''
@@ -83,8 +86,13 @@ N/A (see Issues below)
 Priority: *normal*
 
 * Performance tests are run against Core server (almighty-core)
+* Performance tests are run against Jobs server (flow-analysis and so)
 * CRUD tests for workitems
 * Contact information: Pavel Macik
+
+=== Test results
+
+* https://github.com/fabric8-analytics/fabric8-analytics.github.io/perf-tests
 
 === Documentation
 
