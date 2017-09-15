@@ -92,7 +92,7 @@ Priority: *normal*
 
 === Test results
 
-* https://github.com/fabric8-analytics/fabric8-analytics.github.io/perf-tests
+* https://github.com/fabric8-analytics/fabric8-analytics.github.io/tree/master/perf-tests
 
 === Documentation
 
@@ -214,3 +214,4 @@ Move this document from wiki to the new repo? *fabric8-qa* or something like thi
 * http://docs.python-requests.org/en/master/[Requests: HTTP for Humans]
 * https://en.wikipedia.org/wiki/Regression_testing[Regression testing]
 * https://github.com/pmacik/ldimaggi-perfcake[Red Hat Developer Performance Tests]
+
